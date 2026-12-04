@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ember &amp; Thyme — Wood-Fired Kitchen</title>
+  <meta name="description" content="Seasonal, wood-fired cooking in Indiranagar, Bengaluru. View our menu, read our story and reserve a table." />
+  <meta property="og:title" content="Ember &amp; Thyme — Wood-Fired Kitchen" />
+  <meta property="og:description" content="Seasonal, wood-fired cooking. View our menu and reserve a table." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="mini project.css">
+</head>
+<body>
+  <header class="r-nav">
+    <a href="#top" class="r-logo">Ember <em>&amp;</em> Thyme</a>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#about">Story</a>
+      <a href="#visit">Visit</a>
+      <a href="#reserve" class="r-btn r-btn-sm">Reserve</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="top" class="r-hero">
+      <p class="r-eyebrow">Wood-fired · Seasonal · Since 2014</p>
+      <h1>Cooked slow,<br /><em>over open flame.</em></h1>
+      <p class="r-lead">A neighbourhood kitchen where every plate meets the fire. Local produce, honest wine, and a long table waiting for you.</p>
+      <div class="r-actions">
+        <a href="#reserve" class="r-btn">Book a table</a>
+        <a href="#menu" class="r-btn r-btn-ghost">See the menu</a>
+      </div>
+    </section>
+
+    <section id="menu" class="r-section">
+      <h2 class="r-title">The Menu</h2>
+      <div class="r-menu">
+        <div class="r-card">
+          <h3>Starters</h3>
+          <ul>
+            <li>
+              <div class="r-row"><span>Charred Leeks</span><span class="r-dots"></span><span class="r-price">₹420</span></div>
+              <p>Romesco, toasted hazelnut, sorrel</p>
+            </li>
+            <li>
+              <div class="r-row"><span>Burrata &amp; Figs</span><span class="r-dots"></span><span class="r-price">₹560</span></div>
+              <p>Smoked honey, black pepper, sourdough</p>
+            </li>
+            <li>
+              <div class="r-row"><span>Ember Prawns</span><span class="r-dots"></span><span class="r-price">₹640</span></div>
+              <p>Garlic butter, lemon, chilli oil</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="r-card">
+          <h3>Mains</h3>
+          <ul>
+            <li>
+              <div class="r-row"><span>Wood-Fired Lamb</span><span class="r-dots"></span><span class="r-price">₹1,180</span></div>
+              <p>Thyme jus, crushed potatoes, mint</p>
+            </li>
+            <li>
+              <div class="r-row"><span>Coal-Roasted Cauliflower</span><span class="r-dots"></span><span class="r-price">₹720</span></div>
+              <p>Tahini, pomegranate, dukkah</p>
+            </li>
+            <li>
+              <div class="r-row"><span>Line-Caught Seabass</span><span class="r-dots"></span><span class="r-price">₹1,050</span></div>
+              <p>Fennel, brown butter, capers</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="r-card">
+          <h3>Desserts</h3>
+          <ul>
+            <li>
+              <div class="r-row"><span>Burnt Basque Cheesecake</span><span class="r-dots"></span><span class="r-price">₹480</span></div>
+              <p>Poached cherries</p>
+            </li>
+            <li>
+              <div class="r-row"><span>Dark Chocolate Tart</span><span class="r-dots"></span><span class="r-price">₹450</span></div>
+              <p>Sea salt, crème fraîche</p>
+            </li>
+            <li>
+              <div class="r-row"><span>Smoked Vanilla Ice</span><span class="r-dots"></span><span class="r-price">₹320</span></div>
+              <p>Olive oil, flaky salt</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="r-section r-about">
+      <div>
+        <h2 class="r-title">Our Story</h2>
+        <p>Ember &amp; Thyme began with a single wood oven and a stubborn belief: fire makes food taste like itself. Twelve years on, we still light it every morning at six.</p>
+        <p>Our menu changes with what our farmers bring through the back door, so come hungry and curious.</p>
+      </div>
+      <div class="r-stats">
+        <div><strong>12</strong><span>Years of fire</span></div>
+        <div><strong>40+</strong><span>Local growers</span></div>
+        <div><strong>1</strong><span>Very old oven</span></div>
+      </div>
+    </section>
+
+    <section id="reserve" class="r-section r-reserve">
+      <h2 class="r-title">Reserve a Table</h2>
+      <form class="r-form" action="#" method="get">
+        <label>Name<input type="text" name="name" required /></label>
+        <label>Phone<input type="tel" name="phone" required /></label>
+        <label>Date<input type="date" name="date" required /></label>
+        <label>Time<input type="time" name="time" required /></label>
+        <label>Guests
+          <select name="guests">
+            <option>1</option>
+            <option selected>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+          </select>
+        </label>
+        <button type="submit" class="r-btn">Request booking</button>
+      </form>
+    </section>
+  </main>
+
+  <footer id="visit" class="r-footer">
+    <div>
+      <h4>Find us</h4>
+      <p>18 Hearth Lane, Indiranagar<br />Bengaluru 560038</p>
+    </div>
+    <div>
+      <h4>Hours</h4>
+      <p>Tue–Sun · 12:00–15:00<br />18:30–23:00 · Closed Mon</p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>+91 80 4000 1234<br />hello@emberandthyme.in</p>
+    </div>
+    <p class="r-copy">© 2026 Ember &amp; Thyme</p>
+  </footer>
+</body>
+</html>
