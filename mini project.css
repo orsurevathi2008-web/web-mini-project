@@ -1,0 +1,292 @@
+/* ==========================================================================
+   Ember & Thyme — plain CSS, no frameworks, no scripts.
+   ========================================================================== */
+
+:root {
+  --r-bg: oklch(0.18 0.015 50);
+  --r-surface: oklch(0.23 0.02 50);
+  --r-ink: oklch(0.94 0.02 80);
+  --r-muted: oklch(0.72 0.03 70);
+  --r-ember: oklch(0.7 0.17 50);
+  --r-line: oklch(0.35 0.02 50);
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--r-bg);
+  color: var(--r-ink);
+  font-family: "Georgia", "Times New Roman", serif;
+  min-height: 100vh;
+}
+
+a { color: inherit; text-decoration: none; }
+em { color: var(--r-ember); font-style: italic; }
+
+/* ---------- Nav ---------- */
+.r-nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 6vw;
+  background: color-mix(in oklab, var(--r-bg) 88%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--r-line);
+}
+
+.r-logo { font-size: 1.5rem; letter-spacing: 0.02em; }
+
+.r-nav nav {
+  display: flex;
+  gap: 1.8rem;
+  align-items: center;
+  font-family: system-ui, sans-serif;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.r-nav nav a:hover { color: var(--r-ember); }
+
+/* ---------- Buttons ---------- */
+.r-btn {
+  display: inline-block;
+  background: var(--r-ember);
+  color: var(--r-bg);
+  padding: 0.9rem 1.8rem;
+  border: 1px solid var(--r-ember);
+  font-family: system-ui, sans-serif;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.r-btn:hover { transform: translateY(-2px); }
+.r-btn-sm { padding: 0.55rem 1.1rem; }
+
+.r-btn-ghost {
+  background: transparent;
+  color: var(--r-ink);
+  border-color: var(--r-line);
+}
+
+/* ---------- Hero ---------- */
+.r-hero {
+  min-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 4rem 6vw;
+  background:
+    radial-gradient(ellipse at 80% 70%, color-mix(in oklab, var(--r-ember) 35%, transparent), transparent 55%),
+    radial-gradient(ellipse at 10% 10%, var(--r-surface), transparent 60%);
+}
+
+.r-eyebrow {
+  font-family: system-ui, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  font-size: 0.8rem;
+  color: var(--r-ember);
+}
+
+.r-hero h1 {
+  font-size: clamp(3rem, 8vw, 7rem);
+  line-height: 1;
+  margin: 1.2rem 0;
+  font-weight: 400;
+}
+
+.r-lead {
+  max-width: 34rem;
+  color: var(--r-muted);
+  font-size: 1.15rem;
+  line-height: 1.7;
+}
+
+.r-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2.2rem;
+  flex-wrap: wrap;
+}
+
+/* ---------- Sections ---------- */
+.r-section {
+  padding: 6rem 6vw;
+  border-top: 1px solid var(--r-line);
+}
+
+.r-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 400;
+  margin-bottom: 3rem;
+}
+
+/* ---------- Menu ---------- */
+.r-menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.r-card {
+  background: var(--r-surface);
+  padding: 2rem;
+  border: 1px solid var(--r-line);
+}
+
+.r-card h3 {
+  color: var(--r-ember);
+  font-weight: 400;
+  font-style: italic;
+  font-size: 1.6rem;
+  margin: 0 0 1.5rem;
+}
+
+.r-card ul { margin: 0; padding: 0; }
+.r-card li { margin-bottom: 1.4rem; list-style: none; }
+
+.r-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.r-dots { flex: 1; border-bottom: 1px dotted var(--r-line); }
+
+.r-price {
+  color: var(--r-ember);
+  font-family: system-ui, sans-serif;
+  font-size: 0.95rem;
+}
+
+.r-card p {
+  color: var(--r-muted);
+  font-size: 0.9rem;
+  margin-top: 0.3rem;
+  font-family: system-ui, sans-serif;
+}
+
+/* ---------- Story ---------- */
+.r-about {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.r-about p {
+  color: var(--r-muted);
+  line-height: 1.8;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.r-stats { display: grid; gap: 1.5rem; }
+
+.r-stats div {
+  border-left: 2px solid var(--r-ember);
+  padding-left: 1.2rem;
+}
+
+.r-stats strong {
+  display: block;
+  font-size: 2.8rem;
+  font-weight: 400;
+}
+
+.r-stats span {
+  color: var(--r-muted);
+  font-family: system-ui, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.75rem;
+}
+
+/* ---------- Reservation ---------- */
+.r-reserve { background: var(--r-surface); }
+
+.r-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.4rem;
+  max-width: 900px;
+}
+
+.r-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-family: system-ui, sans-serif;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--r-muted);
+}
+
+.r-form input,
+.r-form select {
+  background: var(--r-bg);
+  color: var(--r-ink);
+  border: 1px solid var(--r-line);
+  padding: 0.85rem;
+  font-size: 1rem;
+  color-scheme: dark;
+}
+
+.r-form input:focus,
+.r-form select:focus { outline: 2px solid var(--r-ember); }
+
+.r-form button {
+  align-self: end;
+  justify-self: start;
+}
+
+/* ---------- Footer ---------- */
+.r-footer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  padding: 4rem 6vw 2rem;
+  border-top: 1px solid var(--r-line);
+}
+
+.r-footer h4 {
+  color: var(--r-ember);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 1.3rem;
+  margin: 0 0 0.6rem;
+}
+
+.r-footer p {
+  color: var(--r-muted);
+  line-height: 1.7;
+  font-family: system-ui, sans-serif;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.r-copy {
+  grid-column: 1 / -1;
+  border-top: 1px solid var(--r-line);
+  padding-top: 1.5rem;
+  font-size: 0.8rem;
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 760px) {
+  .r-nav nav a:not(.r-btn) { display: none; }
+  .r-about,
+  .r-footer { grid-template-columns: 1fr; }
+}
